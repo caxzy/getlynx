@@ -1,7 +1,7 @@
 {
   "name": "lynx-site",
-  "version": "pblongterm-1.60",
-  "private": true,
+  "version": "pblongterm-1.70",
+  "private": false,
   "scripts": {
     "dev": "next dev",
     "build": "next build",

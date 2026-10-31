@@ -1,5 +1,5 @@
 //© 2022-2026 LynxSoftworks.
-//caxzy.github.io/getlynx 2026
+//caxzy.github.io/getlynx - 2026
 'use client';
 
 import { useState, useEffect } from 'react';
@@ -58,7 +58,7 @@ export default function Home() {
               A new Windows optimizer designed for you.
             </h1>
             <p className="text-neutral-400 text-sm leading-relaxed max-w-xl">
-              From the project's collapse to its further development. The new Lynx Optimizer offers newer and better optimizations for Windows 10/11, designed specifically for you.
+              A new look, better optimizations – 100% privacy. An even better and more efficient Optimization Panel for Windows 10/11, designed for you, from 2022 to the present.
             </p>
             <div className="pt-2 flex gap-3">
               <button
