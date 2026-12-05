@@ -37,6 +37,15 @@ export default function Home() {
             </button>
             <span className="text-neutral-700">/</span>
             <a
+              href="https://github.com/caxzy/LynxOptimizer"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-neutral-400 hover:text-neutral-200 transition-colors"
+            >
+              GitHub
+            </a>
+            <span className="text-neutral-700">/</span>
+            <a
               href="https://discord.com/invite/JVEWR9CGk5"
               target="_blank"
               rel="noopener noreferrer"
@@ -88,12 +97,17 @@ export default function Home() {
             <div className="space-y-3 pt-2">
               <div className="p-4 bg-[#161616] border border-[#262626] rounded flex items-center justify-between text-sm">
                 <div>
-                  <span className="font-medium text-white">LynxOptimizer.zip</span>
-                  <span className="block text-xs text-neutral-500 mt-0.5">Windows 10/11 (64-bit) (SOON.)</span>
+                  <span className="font-medium text-white">Latest Build - {version}</span>
+                  <span className="block text-xs text-neutral-500 mt-0.5">Windows 10/11 (64-bit) - PREVIEW BUILD.</span>
                 </div>
-                <button className="bg-purple-600 hover:bg-purple-500 text-white px-3 py-1.5 rounded text-xs font-medium transition-colors">
-                  download
-                </button>
+                <a
+                  href="https://github.com/caxzy/LynxOptimizer/releases"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-purple-600 hover:bg-purple-500 text-white px-3 py-1.5 rounded text-xs font-medium transition-colors"
+                >
+                  Download
+                </a>
               </div>
             </div>
           </div>
