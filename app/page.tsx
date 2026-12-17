@@ -98,7 +98,7 @@ export default function Home() {
               <div className="p-4 bg-[#161616] border border-[#262626] rounded flex items-center justify-between text-sm">
                 <div>
                   <span className="font-medium text-white">Latest Build - {version}</span>
-                  <span className="block text-xs text-neutral-500 mt-0.5">Windows 10/11 (64-bit) - PREVIEW BUILD.</span>
+                  <span className="block text-xs text-neutral-500 mt-0.5">Windows 10/11 (x64 & x32 bit.) - PREVIEW BUILD.</span>
                 </div>
                 <a
                   href="https://github.com/caxzy/LynxOptimizer/releases"
